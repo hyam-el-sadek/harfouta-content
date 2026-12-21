@@ -1,0 +1,46 @@
+{
+  "format": "harfouta-content",
+  "version": 1,
+  "updatedAt": "2026-12-21T18:45:00Z",
+  "lessons": [
+    {
+      "id": "shared-baa-1",
+      "custom": true,
+      "shared": true,
+      "status": "published",
+      "subject": "arabic",
+      "level": 2,
+      "order": 900,
+      "updatedAt": 1766342700000,
+      "createdAt": 1766342700000,
+      "title": { "ar": "حرف الباء", "en": "The letter Baa" },
+      "objective": { "ar": "أعرف كلمات تبدأ بحرف الباء", "en": "Know words that start with Baa" },
+      "activities": [
+        {
+          "id": "shared-baa-1-q0",
+          "type": "mcq",
+          "skill": "arabic.letters",
+          "difficulty": 2,
+          "prompt": { "ar": "أي كلمة تبدأ بحرف الباء؟", "en": "Which word starts with Baa?" },
+          "options": [
+            { "ar": "بطة", "en": "duck", "emoji": "🦆", "correct": true },
+            { "ar": "قطة", "en": "cat", "emoji": "🐱" },
+            { "ar": "شمس", "en": "sun", "emoji": "🔆" }
+          ]
+        },
+        {
+          "id": "shared-baa-1-q1",
+          "type": "mcq",
+          "skill": "arabic.letters",
+          "difficulty": 2,
+          "prompt": { "ar": "أي صورة معناها «بطة»؟", "en": "Which picture is a duck?" },
+          "options": [
+            { "ar": "قطة", "en": "cat", "emoji": "🐱" },
+            { "ar": "بطة", "en": "duck", "emoji": "🦆", "correct": true },
+            { "ar": "تفاحة", "en": "apple", "emoji": "🍎" }
+          ]
+        }
+      ]
+    }
+  ]
+}
