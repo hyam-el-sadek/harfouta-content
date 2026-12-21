@@ -1,7 +1,7 @@
 {
   "format": "harfouta-content",
   "version": 1,
-  "updatedAt": "2026-12-21T19:55:27.322Z",
+  "updatedAt": "2026-12-21T19:59:43.000Z",
   "lessons": [
     {
       "id": "shared-baa-1",
@@ -79,67 +79,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "custom-mxxp1ons",
-      "title": {
-        "ar": "درس هيام التجريبي",
-        "en": "Hyam test lesson"
-      },
-      "objective": {
-        "ar": "أتعرّف على الكلمات",
-        "en": "أتعرّف على الكلمات"
-      },
-      "subject": "arabic",
-      "level": 2,
-      "questions": [
-        {
-          "ar": "إيه اللي بيبدأ بحرف الباء؟",
-          "en": "Which word starts with Baa?",
-          "options": [
-            {
-              "ar": "بطة",
-              "en": "بطة",
-              "correct": true
-            },
-            {
-              "ar": "قرد",
-              "en": "قرد",
-              "correct": false
-            }
-          ]
-        }
-      ],
-      "activities": [
-        {
-          "id": "q0",
-          "type": "mcq",
-          "skill": "custom.arabic",
-          "difficulty": 2,
-          "prompt": {
-            "ar": "إيه اللي بيبدأ بحرف الباء؟",
-            "en": "Which word starts with Baa?"
-          },
-          "options": [
-            {
-              "ar": "بطة",
-              "en": "بطة",
-              "correct": true
-            },
-            {
-              "ar": "قرد",
-              "en": "قرد",
-              "correct": false
-            }
-          ],
-          "__preview": true
-        }
-      ],
-      "version": 1,
-      "custom": true,
-      "status": "published",
-      "updatedAt": 1797882902016,
-      "createdAt": 1797882902016
     }
   ]
 }
