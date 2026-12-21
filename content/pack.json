@@ -1,7 +1,7 @@
 {
   "format": "harfouta-content",
   "version": 1,
-  "updatedAt": "2026-12-21T18:45:00Z",
+  "updatedAt": "2026-12-21T19:55:27.322Z",
   "lessons": [
     {
       "id": "shared-baa-1",
@@ -13,19 +13,41 @@
       "order": 900,
       "updatedAt": 1766342700000,
       "createdAt": 1766342700000,
-      "title": { "ar": "حرف الباء", "en": "The letter Baa" },
-      "objective": { "ar": "أعرف كلمات تبدأ بحرف الباء", "en": "Know words that start with Baa" },
+      "title": {
+        "ar": "حرف الباء",
+        "en": "The letter Baa"
+      },
+      "objective": {
+        "ar": "أعرف كلمات تبدأ بحرف الباء",
+        "en": "Know words that start with Baa"
+      },
       "activities": [
         {
           "id": "shared-baa-1-q0",
           "type": "mcq",
           "skill": "arabic.letters",
           "difficulty": 2,
-          "prompt": { "ar": "أي كلمة تبدأ بحرف الباء؟", "en": "Which word starts with Baa?" },
+          "prompt": {
+            "ar": "أي كلمة تبدأ بحرف الباء؟",
+            "en": "Which word starts with Baa?"
+          },
           "options": [
-            { "ar": "بطة", "en": "duck", "emoji": "🦆", "correct": true },
-            { "ar": "قطة", "en": "cat", "emoji": "🐱" },
-            { "ar": "شمس", "en": "sun", "emoji": "🔆" }
+            {
+              "ar": "بطة",
+              "en": "duck",
+              "emoji": "🦆",
+              "correct": true
+            },
+            {
+              "ar": "قطة",
+              "en": "cat",
+              "emoji": "🐱"
+            },
+            {
+              "ar": "شمس",
+              "en": "sun",
+              "emoji": "🔆"
+            }
           ]
         },
         {
@@ -33,14 +55,91 @@
           "type": "mcq",
           "skill": "arabic.letters",
           "difficulty": 2,
-          "prompt": { "ar": "أي صورة معناها «بطة»؟", "en": "Which picture is a duck?" },
+          "prompt": {
+            "ar": "أي صورة معناها «بطة»؟",
+            "en": "Which picture is a duck?"
+          },
           "options": [
-            { "ar": "قطة", "en": "cat", "emoji": "🐱" },
-            { "ar": "بطة", "en": "duck", "emoji": "🦆", "correct": true },
-            { "ar": "تفاحة", "en": "apple", "emoji": "🍎" }
+            {
+              "ar": "قطة",
+              "en": "cat",
+              "emoji": "🐱"
+            },
+            {
+              "ar": "بطة",
+              "en": "duck",
+              "emoji": "🦆",
+              "correct": true
+            },
+            {
+              "ar": "تفاحة",
+              "en": "apple",
+              "emoji": "🍎"
+            }
           ]
         }
       ]
+    },
+    {
+      "id": "custom-mxxp1ons",
+      "title": {
+        "ar": "درس هيام التجريبي",
+        "en": "Hyam test lesson"
+      },
+      "objective": {
+        "ar": "أتعرّف على الكلمات",
+        "en": "أتعرّف على الكلمات"
+      },
+      "subject": "arabic",
+      "level": 2,
+      "questions": [
+        {
+          "ar": "إيه اللي بيبدأ بحرف الباء؟",
+          "en": "Which word starts with Baa?",
+          "options": [
+            {
+              "ar": "بطة",
+              "en": "بطة",
+              "correct": true
+            },
+            {
+              "ar": "قرد",
+              "en": "قرد",
+              "correct": false
+            }
+          ]
+        }
+      ],
+      "activities": [
+        {
+          "id": "q0",
+          "type": "mcq",
+          "skill": "custom.arabic",
+          "difficulty": 2,
+          "prompt": {
+            "ar": "إيه اللي بيبدأ بحرف الباء؟",
+            "en": "Which word starts with Baa?"
+          },
+          "options": [
+            {
+              "ar": "بطة",
+              "en": "بطة",
+              "correct": true
+            },
+            {
+              "ar": "قرد",
+              "en": "قرد",
+              "correct": false
+            }
+          ],
+          "__preview": true
+        }
+      ],
+      "version": 1,
+      "custom": true,
+      "status": "published",
+      "updatedAt": 1797882902016,
+      "createdAt": 1797882902016
     }
   ]
 }
